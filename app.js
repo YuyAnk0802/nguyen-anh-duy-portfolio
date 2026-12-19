@@ -155,9 +155,9 @@
       if (!email || !label) return;
       try {
         await navigator.clipboard.writeText(email);
-        label.textContent = "Email Copied";
+        label.textContent = "Đã sao chép";
         window.setTimeout(() => {
-          label.textContent = "Copy Email";
+          label.textContent = "Sao chép Email";
         }, 2200);
       } catch {
         label.textContent = email;

@@ -13,8 +13,8 @@
   --border-strong: rgba(255, 255, 255, 0.16);
 
   --font-display: "Anton", Impact, sans-serif;
-  --font-body: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-script: "Caveat", cursive;
+  --font-body: "Be Vietnam Pro", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-script: "Dancing Script", cursive;
 
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 }
