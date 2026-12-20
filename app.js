@@ -47,7 +47,8 @@
       });
 
       workCards.forEach((card) => {
-        const match = selected === "all" || card.dataset.category === selected;
+        const categories = (card.dataset.category || "").split(/\s+/);
+        const match = selected === "all" || categories.includes(selected);
         card.classList.toggle("is-hidden", !match);
       });
     });
